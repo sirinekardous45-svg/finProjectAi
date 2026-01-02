@@ -52,4 +52,4 @@ This app can be deployed easily using GitHub Pages:
 
 📧 Contact: samah.saidi@polytechnicien.tn
 
-🔗 GitHub: https://github.com/samah-saidi
+🔗 GitHub: https://github.com/samah-saidi# finProjectAi
